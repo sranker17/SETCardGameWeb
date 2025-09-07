@@ -1,0 +1,22 @@
+{
+  "/auth": {
+    "target": "<YOUR_API_BASE_URL>",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/singleplayer": {
+    "target": "<YOUR_API_BASE_URL>",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/multiplayer": {
+    "target": "<YOUR_API_BASE_URL>",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/scoreboard": {
+    "target": "<YOUR_API_BASE_URL>",
+    "secure": false,
+    "changeOrigin": true
+  }
+}

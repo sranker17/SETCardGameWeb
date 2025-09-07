@@ -1,0 +1,77 @@
+body, :host {
+  height: 100dvh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.game-over-bg {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e3f0ff 0%, #f8fcf8 100%);
+}
+.game-over-container {
+  min-height: unset;
+  min-width: unset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* Remove background here to let .game-over-card show */
+  background: none;
+  gap: 1.5em;
+}
+.game-over-card {
+  background: #fafdff;
+  border-radius: 2em;
+  box-shadow: 0 4px 24px 0 #b3cde633, 0 1.5px 4px #b3cde655;
+  padding: 2.5em 2em 2em 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+  max-width: 95vw;
+  gap: 1.5em;
+}
+.game-over-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2em;
+  margin-bottom: 1.2em;
+}
+.game-over-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0.5em;
+}
+.game-over-container h2,
+.game-over-container p,
+.game-over-container button {
+  text-align: center;
+}
+button {
+  margin-top: 1.5em;
+  background: #f6fbff;
+  border: 1.5px solid #bcd;
+  border-radius: 1em;
+  color: #234;
+  font-size: 1em;
+  padding: 0.5em 1.2em;
+  cursor: pointer;
+  transition: box-shadow 0.18s, border-color 0.18s, background 0.18s;
+}
+button:hover {
+  border-color: #7bb6e6;
+  background: #e3f0ff;
+  box-shadow: 0 2px 8px #b3cde655;
+}
+button + button {
+  margin-left: 0;
+}

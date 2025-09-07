@@ -1,0 +1,114 @@
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  background: #f6fbff;
+  border-radius: 1em;
+  border: 1.5px solid #bcd;
+  color: #234;
+  font-size: 1.15em;
+  font-weight: 500;
+  padding: 0.7em 1.2em;
+  box-shadow: 0 1.5px 4px #b3cde622;
+  transition: box-shadow 0.18s, border-color 0.18s, background 0.18s;
+  cursor: pointer;
+  margin-top: 0.5em;
+  width: 100%;
+  border: none;
+  outline: none;
+}
+.logout-btn:hover {
+  border-color: #e53935;
+  background: #ffeaea;
+  color: #b71c1c;
+  box-shadow: 0 2px 8px #e5393555;
+}
+.disabled-link {
+  pointer-events: none;
+  opacity: 0.5;
+  filter: grayscale(0.5);
+  cursor: not-allowed;
+}
+.login-hint {
+  color: #c62828;
+  font-size: 1.08em;
+  margin-top: 1.2em;
+  text-align: center;
+}
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+.main-menu-bg {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e3f0ff 0%, #f8fcf8 100%);
+}
+.main-menu-card {
+  background: #fafdff;
+  border-radius: 2em;
+  box-shadow: 0 4px 24px 0 #b3cde633, 0 1.5px 4px #b3cde655;
+  padding: 2.5em 2em 2em 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+  max-width: 95vw;
+  gap: 1.5em;
+}
+.main-menu-title {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 0.5em;
+}
+.main-menu-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #b3cde655;
+}
+.main-menu-title h1 {
+  color: #3a5a7a;
+  font-size: 2.2em;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+.main-menu-icons {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 0.5em;
+}
+.main-menu-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  width: 100%;
+  margin-top: 1em;
+}
+.main-menu-nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  background: #f6fbff;
+  border-radius: 1em;
+  border: 1.5px solid #bcd;
+  color: #234;
+  font-size: 1.15em;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.7em 1.2em;
+  box-shadow: 0 1.5px 4px #b3cde622;
+  transition: box-shadow 0.18s, border-color 0.18s, background 0.18s;
+}
+.main-menu-nav a:hover {
+  border-color: #7bb6e6;
+  background: #e3f0ff;
+  box-shadow: 0 2px 8px #b3cde655;
+}
+.material-icons {
+  font-size: 1.3em;
+  color: #7bb6e6;
+  vertical-align: middle;
+}

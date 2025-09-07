@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SET</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/mipmap-xxhdpi/ic_launcher.png">
+</head>
+<style>
+  html, body {
+    height: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    min-width: 100vw;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #e3f0ff 0%, #f8fcf8 100%);
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+    color: #234;
+  }
+  body, app-root {
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  h1, h2, h3, h4, h5 {
+    color: #3a5a7a;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+  button, input, select, textarea {
+    font-family: inherit;
+    font-size: 1em;
+    border-radius: 8px;
+    border: 1px solid #bcd;
+    background: #f6fbff;
+    color: #234;
+    padding: 0.5em 1em;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    outline: none;
+  }
+  button:hover, input:focus, select:focus, textarea:focus {
+    border-color: #7bb6e6;
+    box-shadow: 0 0 0 2px #b3e5fc55;
+  }
+  ::selection {
+    background: #b3e5fc;
+  }
+  /* Scrollbar styling for all scrollable areas */
+  ::-webkit-scrollbar {
+    width: 10px;
+    background: #e3f0ff;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #b3cde6;
+    border-radius: 8px;
+  }
+</style>
+<body>
+  <app-root></app-root>
+</body>
+</html>
